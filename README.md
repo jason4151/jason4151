@@ -12,4 +12,4 @@
 - [awslabs/eks-node-viewer](https://github.com/awslabs/eks-node-viewer) - EKS Node Viewer (1 year ago)
 - [opentofu/opentofu](https://github.com/opentofu/opentofu) - OpenTofu lets you declaratively manage your cloud infrastructure. (1 year ago)
 - [aws/eks-charts](https://github.com/aws/eks-charts) - Amazon EKS Helm chart repository (1 year ago)
-- [CloudNativeStudyGroup/Linux-Foundation-Coupons](https://github.com/CloudNativeStudyGroup/Linux-Foundation-Coupons) - Latest discount coupons for Linux Foundation certifications (CKA, CKAD, CKS, KCNA) and training bundles (1 year ago)
+- [CloudNativeStudyGroup/Linux-Foundation-Coupons](https://github.com/CloudNativeStudyGroup/Linux-Foundation-Coupons) - Linux Foundation coupon codes, checked and updated: discounts on CKA, CKAD, CKS, KCNA, Kubestronaut and all Linux Foundation certifications (1 year ago)
